@@ -65,3 +65,10 @@ Interested in Data Analytics, Business Intelligence, and Data Visualization.
 **Tool:** Microsoft Power BI
 
 ⭐ Thank you for visiting this repository!
+
+## Connect With Me
+
+- LinkedIn: [Connect with me on LinkedIn](linkedin.com/in/nisha-a-4a369129a)
+- GitHub: [Explore my projects](https://github.com/nnishaa503-star)
+
+Aspiring Data Analyst | Excel | SQL | Power BI | Python

@@ -10,7 +10,7 @@ The dashboard provides a comprehensive view of employee demographics, hiring pat
 It aims to make HR data easier to understand through interactive visualizations and key performance indicators.
 
 ## 🖥️ Dashboard Preview
- <img width="1152" height="642" alt="Screenshot 2026-12-27 103208" src="https://github.com/user-attachments/assets/b967ee15-2ab2-4d40-9f82-6809721f77ea" />
+ <img width="1155" height="649" alt="Screenshot 2026-12-28 191925" src="https://github.com/user-attachments/assets/a881af77-2c7d-4fe2-bf1f-be1f018983d4" />
 
 
 ## 🎯 Key Metrics
